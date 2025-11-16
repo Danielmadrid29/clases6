@@ -1,0 +1,14 @@
+C:\Users\Pc\Desktop\proyecto6\clases6\bin\Debug\net8.0\clases6.exe
+C:\Users\Pc\Desktop\proyecto6\clases6\bin\Debug\net8.0\clases6.deps.json
+C:\Users\Pc\Desktop\proyecto6\clases6\bin\Debug\net8.0\clases6.runtimeconfig.json
+C:\Users\Pc\Desktop\proyecto6\clases6\bin\Debug\net8.0\clases6.dll
+C:\Users\Pc\Desktop\proyecto6\clases6\bin\Debug\net8.0\clases6.pdb
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.AssemblyInfo.cs
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.dll
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\refint\clases6.dll
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.pdb
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\clases6.genruntimeconfig.cache
+C:\Users\Pc\Desktop\proyecto6\clases6\obj\Debug\net8.0\ref\clases6.dll
